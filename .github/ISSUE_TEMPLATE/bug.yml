@@ -1,0 +1,7 @@
+name: Docs/integration bug
+description: Broken link, wrong step, client that will not connect
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happened, description: Client, step, exact error }
+    validations: { required: true }
