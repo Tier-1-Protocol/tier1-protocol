@@ -28,7 +28,8 @@ decryption or reading of your own corpus.
    ($19/month after), or sign in — sign-in is your account email, no password.
 2. **Add Tier 1 to any MCP client** that supports remote HTTP servers with
    OAuth 2.1. MCP endpoint: `https://mcp.tier1protocol.app/mcp`
-   (anonymous discovery open, 11 tools). The examples below are the same
+   (anonymous discovery lists all 11 tools; a signed-in free-lane account
+   lists its 8 — see the tool table below). The examples below are the same
    endpoint in each client's own config syntax — use whichever client you
    already run.
 
@@ -66,6 +67,32 @@ Full steps: https://platform.tier1protocol.app/connect/
 - Index your own sources; free lane capped, paid-only tools answer 402 with
   the trial path — never a dead end.
 - Local: ML-KEM-1024 + ML-DSA-87 (CNSA 2.0 post-quantum), encrypted at rest.
+
+### The 11 tools, by lane
+
+Hosted MCP has 11 tools. A signed-in account with no active plan rides the
+free lane and lists 8 of them, capped; the 3-day trial and the paid plan
+list all 11. Directories that inspect as a free-lane account (Glama's
+listing included) therefore show 8 — that is the free surface, not the
+whole product.
+
+| Tool | What it does | Lane |
+|---|---|---|
+| `search` | Parallel batch search; brief, exact excerpts, signed ids | Free, capped |
+| `fetch` | Exact text behind one search result id | Free |
+| `render_context_results` | Revalidate 1–6 result ids, show source coordinates | Free |
+| `index_status` | Sources indexed, pending batches, index fingerprint | Free |
+| `write_document` | Write a note into your library, versioned and indexed | Free, capped |
+| `append_document` | Append to a document; new version auto-indexed | Free, capped |
+| `update_document` | Replace a document's full text; new version auto-indexed | Free, capped |
+| `read_document` | Read a document, current or prior version | Free |
+| `authorize_sources` | Add user-selected private files to your context | Trial / paid |
+| `index` | Index one file's text into your library | Trial / paid |
+| `index_upload_token` | Mint a 15-minute token for browser-index upload | Trial / paid |
+
+Calling a trial/paid tool from the free lane answers 402 with the trial
+path, never a dead end. Pricing: hosted MCP $19/month with a 3-day
+no-card trial; Local $29/month or $249/year.
 
 ## Docs & examples
 
