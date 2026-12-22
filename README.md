@@ -2,7 +2,7 @@
 
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-app.tier1protocol.mcp-blue)](https://registry.modelcontextprotocol.io/v0/servers/app.tier1protocol.mcp%2Ftier-1-protocol/versions/latest)
 [![Glama](https://img.shields.io/badge/Glama-Healthy_100%25-green)](https://glama.ai/mcp/connectors/app.tier1protocol.mcp/tier-1-protocol)
-[![M8ven Verified](https://m8ven.ai/badge/mcp/tier-1-protocol/tier1-protocol?variant=verified)](https://m8ven.ai/mcp/tier-1-protocol/tier1-protocol?s=readme)
+[![M8ven Score](https://m8ven.ai/badge/mcp/tier-1-protocol-tier1-protocol-a33v6f?v=c4fcfc36242857cdbff19dfde37ce9b0)](https://m8ven.ai/mcp/tier-1-protocol-tier1-protocol-a33v6f?s=readme)
 [![Tools](https://img.shields.io/badge/MCP_tools-11-orange)](https://platform.tier1protocol.app/connect/)
 [![License](https://img.shields.io/badge/docs-CC_BY_4.0-lightgrey)](LICENSE)
 [![Website](https://img.shields.io/badge/tier1protocol.network-live-black)](https://www.tier1protocol.network)
