@@ -1,4 +1,8 @@
 # Changelog
+## 2026-12-23
+- Pricing is prepaid T1 loads ($10/$20/$50/$100, 100 T1 = $1, no
+  subscription, no trial) and Tier 1 Local ($29/month or $249/year).
+  The $19 monthly plan and $750 setup below are historical and dead.
 ## 2026-12-18
 - Demo relevance floor fixed (honest empty off-corpus), platform noscript
   pricing fallback, /local/ 1.3.0 PQC stated. MCP schema 16,767B wire.
